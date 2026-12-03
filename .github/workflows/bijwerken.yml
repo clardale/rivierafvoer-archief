@@ -1,0 +1,27 @@
+name: bijwerken
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tests/**", "archief.py"]
+permissions:
+  contents: write
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest && python -m pytest -q tests
+      - run: python archief.py
+      - name: Vastleggen
+        run: |
+          git config user.name "Het bedrijf"
+          git config user.email "bedrijf@clardale.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: dagarchief van $(date -u +%F)"
+          git push
