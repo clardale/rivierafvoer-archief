@@ -58,6 +58,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Andernach,Q,m3/s,1480.0,1504.7,1520.0,96
 2026-12-30,Andernach,Q,m3/s,1480.0,1509.0,1530.0,96
 2026-12-31,Andernach,Q,m3/s,1500.0,1560.2,1650.0,96
+2027-01-01,Andernach,Q,m3/s,1660.0,1868.2,1990.0,96
 2026-11-03,Andernach,W,cm,20.0,23.6,25.0,22
 2026-11-04,Andernach,W,cm,22.0,25.5,30.0,96
 2026-11-05,Andernach,W,cm,24.0,26.7,30.0,96
@@ -117,6 +118,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Andernach,W,cm,208.0,211.6,214.0,96
 2026-12-30,Andernach,W,cm,208.0,212.4,215.0,96
 2026-12-31,Andernach,W,cm,211.0,220.5,235.0,96
+2027-01-01,Andernach,W,cm,236.0,267.0,285.0,96
 2026-11-03,Basel-Rheinhalle,W,cm,481.0,488.9,494.0,66
 2026-11-04,Basel-Rheinhalle,W,cm,468.0,482.9,493.0,288
 2026-11-05,Basel-Rheinhalle,W,cm,472.0,482.2,493.0,288
@@ -176,6 +178,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Basel-Rheinhalle,W,cm,501.0,516.0,525.0,288
 2026-12-30,Basel-Rheinhalle,W,cm,507.0,515.4,524.0,288
 2026-12-31,Basel-Rheinhalle,W,cm,505.0,518.6,527.0,288
+2027-01-01,Basel-Rheinhalle,W,cm,506.0,522.9,538.0,288
 2026-11-03,Bingen,W,cm,42.0,44.2,46.0,22
 2026-11-04,Bingen,W,cm,39.0,44.0,47.0,96
 2026-11-05,Bingen,W,cm,39.0,42.1,44.0,96
@@ -235,6 +238,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Bingen,W,cm,159.0,162.8,164.0,96
 2026-12-30,Bingen,W,cm,160.0,162.1,164.0,96
 2026-12-31,Bingen,W,cm,161.0,162.9,165.0,96
+2027-01-01,Bingen,W,cm,163.0,164.9,167.0,96
 2026-11-03,Bodenheim,W,cm,147.0,148.2,151.0,22
 2026-11-04,Bodenheim,W,cm,142.0,145.2,147.0,96
 2026-11-05,Bodenheim,W,cm,145.0,148.0,150.0,96
@@ -294,6 +298,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Bodenheim,W,cm,267.0,268.8,271.0,96
 2026-12-30,Bodenheim,W,cm,267.0,269.2,271.0,96
 2026-12-31,Bodenheim,W,cm,266.0,269.0,271.0,96
+2027-01-01,Bodenheim,W,cm,262.0,265.1,271.0,96
 2026-11-03,Bonn,Q,m3/s,586.0,589.8,590.0,22
 2026-11-04,Bonn,Q,m3/s,590.0,599.0,603.0,96
 2026-11-05,Bonn,Q,m3/s,603.0,608.5,616.0,96
@@ -353,6 +358,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Bonn,Q,m3/s,1500.0,1522.1,1540.0,96
 2026-12-30,Bonn,Q,m3/s,1530.0,1533.2,1550.0,96
 2026-12-31,Bonn,Q,m3/s,1530.0,1573.6,1650.0,96
+2027-01-01,Bonn,Q,m3/s,1650.0,1842.2,2020.0,96
 2026-11-03,Bonn,W,cm,78.0,79.0,79.0,22
 2026-11-04,Bonn,W,cm,79.0,81.0,82.0,96
 2026-11-05,Bonn,W,cm,82.0,83.2,85.0,96
@@ -412,6 +418,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Bonn,W,cm,243.0,246.2,249.0,96
 2026-12-30,Bonn,W,cm,247.0,248.2,250.0,96
 2026-12-31,Bonn,W,cm,247.0,254.0,265.0,96
+2027-01-01,Bonn,W,cm,265.0,292.2,317.0,96
 2026-11-03,Boppard,W,cm,23.0,23.9,25.0,22
 2026-11-04,Boppard,W,cm,24.0,28.8,31.0,96
 2026-11-05,Boppard,W,cm,23.0,25.3,28.0,96
@@ -471,6 +478,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Boppard,W,cm,192.0,194.3,196.0,96
 2026-12-30,Boppard,W,cm,191.0,193.4,195.0,96
 2026-12-31,Boppard,W,cm,192.0,194.1,196.0,96
+2027-01-01,Boppard,W,cm,196.0,198.6,202.0,96
 2026-11-03,Braubach,W,cm,51.0,53.0,55.0,22
 2026-11-04,Braubach,W,cm,53.0,56.5,59.0,96
 2026-11-05,Braubach,W,cm,53.0,54.2,57.0,96
@@ -530,6 +538,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Braubach,W,cm,206.0,208.0,210.0,96
 2026-12-30,Braubach,W,cm,206.0,207.9,210.0,96
 2026-12-31,Braubach,W,cm,207.0,209.4,213.0,96
+2027-01-01,Braubach,W,cm,213.0,219.9,225.0,96
 2026-11-03,Breisach,W,cm,177.0,181.2,184.0,22
 2026-11-04,Breisach,W,cm,175.0,181.9,189.0,96
 2026-11-05,Breisach,W,cm,174.0,182.2,192.0,96
@@ -589,6 +598,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Breisach,W,cm,180.0,197.2,214.0,96
 2026-12-30,Breisach,W,cm,181.0,198.5,210.0,96
 2026-12-31,Breisach,W,cm,183.0,195.6,215.0,96
+2027-01-01,Breisach,W,cm,186.0,198.3,216.0,96
 2026-11-03,Duisburg-Ruhrort,Q,m3/s,688.0,693.9,705.0,22
 2026-11-04,Duisburg-Ruhrort,Q,m3/s,659.0,676.3,692.0,96
 2026-11-05,Duisburg-Ruhrort,Q,m3/s,659.0,665.9,675.0,96
@@ -648,6 +658,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Duisburg-Ruhrort,Q,m3/s,1740.0,1768.2,1790.0,96
 2026-12-30,Duisburg-Ruhrort,Q,m3/s,1770.0,1820.9,1880.0,96
 2026-12-31,Duisburg-Ruhrort,Q,m3/s,1870.0,1920.4,1970.0,96
+2027-01-01,Duisburg-Ruhrort,Q,m3/s,1970.0,2055.9,2220.0,96
 2026-11-03,Duisburg-Ruhrort,W,cm,157.0,158.5,161.0,22
 2026-11-04,Duisburg-Ruhrort,W,cm,150.0,154.2,158.0,96
 2026-11-05,Duisburg-Ruhrort,W,cm,150.0,151.7,154.0,96
@@ -707,6 +718,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Duisburg-Ruhrort,W,cm,356.0,360.1,363.0,96
 2026-12-30,Duisburg-Ruhrort,W,cm,361.0,368.3,377.0,96
 2026-12-31,Duisburg-Ruhrort,W,cm,376.0,383.7,391.0,96
+2027-01-01,Duisburg-Ruhrort,W,cm,391.0,404.3,428.0,96
 2026-11-03,Düsseldorf,Q,m3/s,656.0,661.3,667.0,22
 2026-11-04,Düsseldorf,Q,m3/s,633.0,647.2,660.0,96
 2026-11-05,Düsseldorf,Q,m3/s,636.0,646.6,656.0,96
@@ -766,6 +778,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Düsseldorf,Q,m3/s,1630.0,1665.1,1700.0,96
 2026-12-30,Düsseldorf,Q,m3/s,1680.0,1700.5,1740.0,96
 2026-12-31,Düsseldorf,Q,m3/s,1730.0,1758.4,1790.0,96
+2027-01-01,Düsseldorf,Q,m3/s,1790.0,1901.7,2080.0,96
 2026-11-03,Düsseldorf,W,cm,24.0,25.4,27.0,22
 2026-11-04,Düsseldorf,W,cm,17.0,21.3,25.0,96
 2026-11-05,Düsseldorf,W,cm,18.0,21.2,24.0,96
@@ -825,6 +838,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Düsseldorf,W,cm,210.0,214.9,220.0,96
 2026-12-30,Düsseldorf,W,cm,217.0,220.4,226.0,96
 2026-12-31,Düsseldorf,W,cm,225.0,229.8,235.0,96
+2027-01-01,Düsseldorf,W,cm,235.0,251.6,278.0,96
 2026-11-03,Emmerich,Q,m3/s,716.0,722.8,731.0,22
 2026-11-04,Emmerich,Q,m3/s,688.0,702.1,721.0,96
 2026-11-05,Emmerich,Q,m3/s,678.0,680.8,693.0,69
@@ -880,6 +894,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Emmerich,Q,m3/s,1720.0,1753.8,1790.0,96
 2026-12-30,Emmerich,Q,m3/s,1780.0,1810.2,1850.0,96
 2026-12-31,Emmerich,Q,m3/s,1850.0,1914.5,1970.0,96
+2027-01-01,Emmerich,Q,m3/s,1970.0,2017.1,2090.0,96
 2026-11-03,Emmerich,W,cm,9.0,11.2,13.0,22
 2026-11-04,Emmerich,W,cm,3.0,6.7,11.0,96
 2026-11-05,Emmerich,W,cm,0.0,1.6,4.0,96
@@ -939,6 +954,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Emmerich,W,cm,194.0,199.1,204.0,96
 2026-12-30,Emmerich,W,cm,203.0,207.6,213.0,96
 2026-12-31,Emmerich,W,cm,213.0,223.0,231.0,96
+2027-01-01,Emmerich,W,cm,231.0,237.8,248.0,96
 2026-11-03,Iffezheim,Q,m3/s,417.0,434.8,449.0,22
 2026-11-04,Iffezheim,Q,m3/s,320.0,380.5,424.0,96
 2026-11-05,Iffezheim,Q,m3/s,303.0,328.2,365.0,96
@@ -998,6 +1014,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Iffezheim,Q,m3/s,737.0,773.9,809.0,96
 2026-12-30,Iffezheim,Q,m3/s,720.0,754.5,792.0,96
 2026-12-31,Iffezheim,Q,m3/s,688.0,770.9,835.0,96
+2027-01-01,Iffezheim,Q,m3/s,783.0,854.2,911.0,96
 2026-11-03,Iffezheim,W,cm,71.0,76.5,81.0,22
 2026-11-04,Iffezheim,W,cm,43.0,61.2,75.0,96
 2026-11-05,Iffezheim,W,cm,39.0,45.6,57.0,96
@@ -1057,6 +1074,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Iffezheim,W,cm,155.0,164.5,174.0,96
 2026-12-30,Iffezheim,W,cm,151.0,159.7,169.0,96
 2026-12-31,Iffezheim,W,cm,143.0,163.5,178.0,96
+2027-01-01,Iffezheim,W,cm,167.0,182.7,196.0,96
 2026-11-03,Kaub,Q,m3/s,513.0,517.9,526.0,22
 2026-11-04,Kaub,Q,m3/s,513.0,530.5,538.0,96
 2026-11-05,Kaub,Q,m3/s,509.0,518.8,526.0,96
@@ -1116,6 +1134,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Kaub,Q,m3/s,1220.0,1230.0,1240.0,96
 2026-12-30,Kaub,Q,m3/s,1210.0,1225.0,1240.0,96
 2026-12-31,Kaub,Q,m3/s,1220.0,1227.7,1240.0,96
+2027-01-01,Kaub,Q,m3/s,1240.0,1247.1,1270.0,96
 2026-11-03,Kaub,W,cm,18.0,19.1,21.0,22
 2026-11-04,Kaub,W,cm,18.0,22.1,24.0,96
 2026-11-05,Kaub,W,cm,17.0,19.3,21.0,96
@@ -1175,6 +1194,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Kaub,W,cm,158.0,159.9,162.0,96
 2026-12-30,Kaub,W,cm,157.0,159.4,162.0,96
 2026-12-31,Kaub,W,cm,158.0,159.8,162.0,96
+2027-01-01,Kaub,W,cm,161.0,162.8,166.0,96
 2026-11-03,Kehl-Kronenhof,Q,m3/s,352.0,388.9,450.0,22
 2026-11-04,Kehl-Kronenhof,Q,m3/s,253.0,367.3,465.0,96
 2026-11-05,Kehl-Kronenhof,Q,m3/s,253.0,329.3,420.0,96
@@ -1234,6 +1254,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Kehl-Kronenhof,Q,m3/s,216.0,484.2,758.0,96
 2026-12-30,Kehl-Kronenhof,Q,m3/s,234.0,434.4,746.0,96
 2026-12-31,Kehl-Kronenhof,Q,m3/s,316.0,608.6,848.0,96
+2027-01-01,Kehl-Kronenhof,Q,m3/s,283.0,594.3,827.0,96
 2026-11-03,Kehl-Kronenhof,W,cm,181.0,183.7,188.0,22
 2026-11-04,Kehl-Kronenhof,W,cm,172.0,181.7,189.0,96
 2026-11-05,Kehl-Kronenhof,W,cm,172.0,178.9,186.0,96
@@ -1293,6 +1314,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Kehl-Kronenhof,W,cm,168.0,189.5,209.0,96
 2026-12-30,Kehl-Kronenhof,W,cm,170.0,185.8,208.0,96
 2026-12-31,Kehl-Kronenhof,W,cm,178.0,198.7,217.0,96
+2027-01-01,Kehl-Kronenhof,W,cm,175.0,197.7,215.0,96
 2026-11-03,Koblenz,W,cm,22.0,22.5,24.0,22
 2026-11-04,Koblenz,W,cm,19.0,23.4,28.0,96
 2026-11-05,Koblenz,W,cm,20.0,23.6,27.0,96
@@ -1352,6 +1374,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Koblenz,W,cm,175.0,177.6,180.0,96
 2026-12-30,Koblenz,W,cm,175.0,178.5,181.0,96
 2026-12-31,Koblenz,W,cm,179.0,187.2,201.0,96
+2027-01-01,Koblenz,W,cm,202.0,224.8,236.0,96
 2026-11-03,Konstanz-Rhein,W,cm,233.0,233.8,234.0,22
 2026-11-04,Konstanz-Rhein,W,cm,233.0,233.5,234.0,96
 2026-11-05,Konstanz-Rhein,W,cm,233.0,233.0,233.0,96
@@ -1411,6 +1434,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Konstanz-Rhein,W,cm,268.0,268.0,268.0,92
 2026-12-30,Konstanz-Rhein,W,cm,267.0,267.0,268.0,96
 2026-12-31,Konstanz-Rhein,W,cm,267.0,267.6,268.0,96
+2027-01-01,Konstanz-Rhein,W,cm,266.0,266.5,267.0,96
 2026-11-03,Köln,Q,m3/s,629.0,634.8,640.0,22
 2026-11-04,Köln,Q,m3/s,626.0,633.2,640.0,96
 2026-11-05,Köln,Q,m3/s,636.0,640.6,647.0,96
@@ -1470,6 +1494,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Köln,Q,m3/s,1570.0,1593.6,1620.0,96
 2026-12-30,Köln,Q,m3/s,1600.0,1610.4,1630.0,96
 2026-12-31,Köln,Q,m3/s,1620.0,1656.0,1730.0,96
+2027-01-01,Köln,Q,m3/s,1730.0,1894.3,2100.0,96
 2026-11-03,Köln,W,cm,66.0,67.6,69.0,22
 2026-11-04,Köln,W,cm,65.0,67.2,69.0,96
 2026-11-05,Köln,W,cm,68.0,69.3,71.0,96
@@ -1529,6 +1554,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Köln,W,cm,252.0,255.5,260.0,96
 2026-12-30,Köln,W,cm,257.0,258.2,261.0,96
 2026-12-31,Köln,W,cm,260.0,265.2,276.0,96
+2027-01-01,Köln,W,cm,276.0,300.3,329.0,96
 2026-11-03,Lobith,W,cm,651.0,653.0,655.0,33
 2026-11-04,Lobith,W,cm,643.0,647.4,653.0,144
 2026-11-05,Lobith,W,cm,639.0,641.2,645.0,144
@@ -1588,6 +1614,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Lobith,W,cm,863.0,866.9,872.0,144
 2026-12-30,Lobith,W,cm,871.0,875.9,881.0,144
 2026-12-31,Lobith,W,cm,881.0,890.0,897.0,144
+2027-01-01,Lobith,W,cm,894.0,901.8,910.0,144
 2026-11-03,Mainz,Q,m3/s,506.0,516.7,530.0,22
 2026-11-04,Mainz,Q,m3/s,472.0,494.7,520.0,96
 2026-11-05,Mainz,Q,m3/s,487.0,501.6,525.0,96
@@ -1647,6 +1674,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Mainz,Q,m3/s,1180.0,1200.1,1220.0,96
 2026-12-30,Mainz,Q,m3/s,1180.0,1193.5,1210.0,96
 2026-12-31,Mainz,Q,m3/s,1180.0,1194.6,1210.0,96
+2027-01-01,Mainz,Q,m3/s,1160.0,1174.8,1220.0,96
 2026-11-03,Mainz,W,cm,121.0,123.2,126.0,22
 2026-11-04,Mainz,W,cm,114.0,118.7,124.0,96
 2026-11-05,Mainz,W,cm,117.0,120.1,125.0,96
@@ -1706,6 +1734,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Mainz,W,cm,247.0,250.0,253.0,96
 2026-12-30,Mainz,W,cm,247.0,249.0,251.0,96
 2026-12-31,Mainz,W,cm,247.0,249.2,252.0,96
+2027-01-01,Mainz,W,cm,243.0,246.1,254.0,96
 2026-11-03,Mannheim,W,cm,78.0,78.0,79.0,22
 2026-11-04,Mannheim,W,cm,77.0,81.7,87.0,96
 2026-11-05,Mannheim,W,cm,73.0,82.3,87.0,96
@@ -1765,6 +1794,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Mannheim,W,cm,201.0,204.2,208.0,96
 2026-12-30,Mannheim,W,cm,206.0,207.0,208.0,96
 2026-12-31,Mannheim,W,cm,197.0,202.6,207.0,96
+2027-01-01,Mannheim,W,cm,197.0,202.8,213.0,96
 2026-11-03,Maxau,Q,m3/s,436.0,438.5,442.0,22
 2026-11-04,Maxau,Q,m3/s,379.0,408.3,436.0,96
 2026-11-05,Maxau,Q,m3/s,339.0,348.1,379.0,96
@@ -1824,6 +1854,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Maxau,Q,m3/s,749.0,758.2,773.0,96
 2026-12-30,Maxau,Q,m3/s,730.0,745.9,777.0,96
 2026-12-31,Maxau,Q,m3/s,718.0,743.7,769.0,96
+2027-01-01,Maxau,Q,m3/s,765.0,806.0,863.0,96
 2026-11-03,Maxau,W,cm,323.0,324.0,325.0,22
 2026-11-04,Maxau,W,cm,301.0,313.1,323.0,96
 2026-11-05,Maxau,W,cm,284.0,288.4,301.0,96
@@ -1883,6 +1914,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Maxau,W,cm,413.0,415.3,419.0,96
 2026-12-30,Maxau,W,cm,408.0,412.1,419.0,96
 2026-12-31,Maxau,W,cm,405.0,411.4,418.0,96
+2027-01-01,Maxau,W,cm,416.0,426.8,440.0,96
 2026-11-03,Neuwied Stadt,W,cm,-13.0,-9.5,-8.0,22
 2026-11-04,Neuwied Stadt,W,cm,-11.0,-7.8,-4.0,96
 2026-11-05,Neuwied Stadt,W,cm,-9.0,-6.9,-4.0,96
@@ -1942,6 +1974,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Neuwied Stadt,W,cm,172.0,176.0,177.0,96
 2026-12-30,Neuwied Stadt,W,cm,173.0,176.4,179.0,96
 2026-12-31,Neuwied Stadt,W,cm,176.0,185.0,200.0,96
+2027-01-01,Neuwied Stadt,W,cm,200.0,231.5,247.0,96
 2026-11-03,Nierstein-Oppenheim,W,cm,67.0,67.9,68.0,22
 2026-11-04,Nierstein-Oppenheim,W,cm,64.0,66.6,68.0,96
 2026-11-05,Nierstein-Oppenheim,W,cm,67.0,70.1,71.0,96
@@ -2001,6 +2034,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Nierstein-Oppenheim,W,cm,188.0,190.2,192.0,96
 2026-12-30,Nierstein-Oppenheim,W,cm,190.0,191.7,193.0,96
 2026-12-31,Nierstein-Oppenheim,W,cm,188.0,190.9,193.0,96
+2027-01-01,Nierstein-Oppenheim,W,cm,184.0,186.5,191.0,96
 2026-11-03,Oberwinter,W,cm,4.0,5.2,7.0,22
 2026-11-04,Oberwinter,W,cm,6.0,8.1,11.0,96
 2026-11-05,Oberwinter,W,cm,8.0,10.0,12.0,96
@@ -2060,6 +2094,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Oberwinter,W,cm,169.0,171.6,174.0,96
 2026-12-30,Oberwinter,W,cm,171.0,173.2,175.0,96
 2026-12-31,Oberwinter,W,cm,171.0,177.9,189.0,96
+2027-01-01,Oberwinter,W,cm,190.0,217.3,238.0,96
 2026-11-03,Oestrich,W,cm,44.0,45.3,46.0,22
 2026-11-04,Oestrich,W,cm,37.0,42.7,45.0,96
 2026-11-05,Oestrich,W,cm,37.0,42.1,44.0,96
@@ -2119,6 +2154,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Oestrich,W,cm,152.0,153.6,155.0,96
 2026-12-30,Oestrich,W,cm,152.0,153.0,155.0,96
 2026-12-31,Oestrich,W,cm,151.0,153.0,154.0,96
+2027-01-01,Oestrich,W,cm,149.0,151.4,155.0,96
 2026-11-03,Ottenheim,W,cm,299.0,299.0,299.0,22
 2026-11-04,Ottenheim,W,cm,299.0,299.0,299.0,96
 2026-11-05,Ottenheim,W,cm,299.0,299.0,299.0,96
@@ -2178,6 +2214,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Ottenheim,W,cm,299.0,299.0,299.0,96
 2026-12-30,Ottenheim,W,cm,299.0,299.0,299.0,96
 2026-12-31,Ottenheim,W,cm,299.0,299.0,299.0,96
+2027-01-01,Ottenheim,W,cm,299.0,299.0,299.0,96
 2026-11-03,Pannerdense Kop,W,cm,616.0,617.2,618.0,33
 2026-11-04,Pannerdense Kop,W,cm,607.0,611.5,616.0,144
 2026-11-05,Pannerdense Kop,W,cm,601.0,603.2,607.0,144
@@ -2237,6 +2274,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Pannerdense Kop,W,cm,832.0,835.3,841.0,144
 2026-12-30,Pannerdense Kop,W,cm,838.0,844.3,849.0,144
 2026-12-31,Pannerdense Kop,W,cm,849.0,857.1,862.0,144
+2027-01-01,Pannerdense Kop,W,cm,861.0,867.4,874.0,144
 2026-11-03,Philippsburg,W,cm,211.0,214.2,219.0,22
 2026-11-04,Philippsburg,W,cm,217.0,221.7,225.0,96
 2026-11-05,Philippsburg,W,cm,194.0,205.0,216.0,96
@@ -2296,6 +2334,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Philippsburg,W,cm,311.0,312.9,314.0,96
 2026-12-30,Philippsburg,W,cm,309.0,312.7,317.0,96
 2026-12-31,Philippsburg,W,cm,306.0,308.1,311.0,96
+2027-01-01,Philippsburg,W,cm,311.0,319.0,328.0,96
 2026-11-03,Plittersdorf,Q,m3/s,448.0,460.7,469.0,22
 2026-11-04,Plittersdorf,Q,m3/s,344.0,408.7,448.0,96
 2026-11-05,Plittersdorf,Q,m3/s,331.0,345.8,375.0,96
@@ -2355,6 +2394,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Plittersdorf,Q,m3/s,745.0,766.8,787.0,96
 2026-12-30,Plittersdorf,Q,m3/s,729.0,749.4,771.0,96
 2026-12-31,Plittersdorf,Q,m3/s,701.0,758.5,805.0,96
+2027-01-01,Plittersdorf,Q,m3/s,792.0,842.3,900.0,96
 2026-11-03,Plittersdorf,W,cm,240.0,243.7,246.0,22
 2026-11-04,Plittersdorf,W,cm,210.0,228.7,240.0,96
 2026-11-05,Plittersdorf,W,cm,206.0,210.4,219.0,96
@@ -2414,6 +2454,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Plittersdorf,W,cm,322.0,327.1,332.0,96
 2026-12-30,Plittersdorf,W,cm,318.0,323.0,328.0,96
 2026-12-31,Plittersdorf,W,cm,311.0,325.1,336.0,96
+2027-01-01,Plittersdorf,W,cm,333.0,344.3,357.0,96
 2026-11-03,Rees,Q,m3/s,713.0,718.1,722.0,22
 2026-11-04,Rees,Q,m3/s,685.0,697.4,713.0,96
 2026-11-05,Rees,Q,m3/s,669.0,676.2,685.0,96
@@ -2473,6 +2514,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Rees,Q,m3/s,1740.0,1766.2,1810.0,96
 2026-12-30,Rees,Q,m3/s,1790.0,1822.6,1870.0,96
 2026-12-31,Rees,Q,m3/s,1860.0,1935.7,1990.0,96
+2027-01-01,Rees,Q,m3/s,1990.0,2048.9,2140.0,96
 2026-11-03,Rees,W,cm,45.0,46.1,47.0,22
 2026-11-04,Rees,W,cm,38.0,41.1,45.0,96
 2026-11-05,Rees,W,cm,34.0,35.8,38.0,96
@@ -2532,6 +2574,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Rees,W,cm,248.0,252.0,258.0,96
 2026-12-30,Rees,W,cm,255.0,259.8,268.0,96
 2026-12-31,Rees,W,cm,266.0,278.1,288.0,96
+2027-01-01,Rees,W,cm,288.0,294.8,310.0,96
 2026-11-03,Rheinweiler,Q,m3/s,39.3,41.2,43.0,22
 2026-11-04,Rheinweiler,Q,m3/s,39.3,40.2,43.0,96
 2026-11-05,Rheinweiler,Q,m3/s,39.3,40.2,41.1,96
@@ -2591,6 +2634,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Rheinweiler,Q,m3/s,44.9,47.2,49.0,96
 2026-12-30,Rheinweiler,Q,m3/s,46.9,47.5,49.0,96
 2026-12-31,Rheinweiler,Q,m3/s,49.0,49.6,51.1,96
+2027-01-01,Rheinweiler,Q,m3/s,49.0,50.3,51.1,96
 2026-11-03,Rheinweiler,W,cm,197.0,198.0,199.0,22
 2026-11-04,Rheinweiler,W,cm,197.0,197.5,199.0,96
 2026-11-05,Rheinweiler,W,cm,197.0,197.5,198.0,96
@@ -2650,6 +2694,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Rheinweiler,W,cm,200.0,201.1,202.0,96
 2026-12-30,Rheinweiler,W,cm,201.0,201.3,202.0,96
 2026-12-31,Rheinweiler,W,cm,202.0,202.3,203.0,96
+2027-01-01,Rheinweiler,W,cm,202.0,202.6,203.0,96
 2026-11-03,Rust,W,cm,78.0,78.0,78.0,22
 2026-11-04,Rust,W,cm,77.0,78.0,79.0,96
 2026-11-05,Rust,W,cm,78.0,78.0,78.0,96
@@ -2709,6 +2754,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Rust,W,cm,80.0,80.0,80.0,96
 2026-12-30,Rust,W,cm,80.0,80.0,80.0,96
 2026-12-31,Rust,W,cm,80.0,81.6,84.0,96
+2027-01-01,Rust,W,cm,81.0,83.2,85.0,96
 2026-11-03,Sankt Goar,W,cm,101.0,102.1,103.0,22
 2026-11-04,Sankt Goar,W,cm,103.0,106.5,108.0,96
 2026-11-05,Sankt Goar,W,cm,101.0,103.2,106.0,96
@@ -2768,6 +2814,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Sankt Goar,W,cm,262.0,264.5,267.0,96
 2026-12-30,Sankt Goar,W,cm,262.0,263.9,267.0,96
 2026-12-31,Sankt Goar,W,cm,263.0,264.4,267.0,96
+2027-01-01,Sankt Goar,W,cm,266.0,268.1,272.0,96
 2026-11-03,Speyer,Q,m3/s,399.0,404.8,412.0,22
 2026-11-04,Speyer,Q,m3/s,412.0,431.4,440.0,96
 2026-11-05,Speyer,Q,m3/s,370.0,399.0,429.0,96
@@ -2827,6 +2874,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Speyer,Q,m3/s,745.0,754.9,765.0,96
 2026-12-30,Speyer,Q,m3/s,745.0,757.9,769.0,96
 2026-12-31,Speyer,Q,m3/s,729.0,737.8,745.0,96
+2027-01-01,Speyer,Q,m3/s,741.0,773.2,807.0,96
 2026-11-03,Speyer,W,cm,167.0,169.4,172.0,22
 2026-11-04,Speyer,W,cm,172.0,179.0,182.0,96
 2026-11-05,Speyer,W,cm,156.0,167.0,178.0,96
@@ -2886,6 +2934,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Speyer,W,cm,270.0,272.5,275.0,96
 2026-12-30,Speyer,W,cm,270.0,273.2,276.0,96
 2026-12-31,Speyer,W,cm,266.0,268.2,270.0,96
+2027-01-01,Speyer,W,cm,269.0,276.9,285.0,96
 2026-11-03,Wesel,Q,m3/s,684.0,690.7,700.0,22
 2026-11-04,Wesel,Q,m3/s,652.0,672.7,692.0,96
 2026-11-05,Wesel,Q,m3/s,648.0,655.3,668.0,96
@@ -2945,6 +2994,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Wesel,Q,m3/s,1730.0,1765.4,1790.0,96
 2026-12-30,Wesel,Q,m3/s,1780.0,1820.1,1870.0,96
 2026-12-31,Wesel,Q,m3/s,1880.0,1946.6,2000.0,96
+2027-01-01,Wesel,Q,m3/s,2000.0,2068.0,2200.0,96
 2026-11-03,Wesel,W,cm,96.0,97.7,100.0,22
 2026-11-04,Wesel,W,cm,88.0,93.2,98.0,96
 2026-11-05,Wesel,W,cm,87.0,88.8,92.0,96
@@ -3004,6 +3054,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Wesel,W,cm,307.0,312.9,317.0,96
 2026-12-30,Wesel,W,cm,316.0,322.0,330.0,96
 2026-12-31,Wesel,W,cm,331.0,342.2,350.0,96
+2027-01-01,Wesel,W,cm,350.0,361.0,381.0,96
 2026-11-03,Worms,Q,m3/s,444.0,444.4,447.0,22
 2026-11-04,Worms,Q,m3/s,441.0,445.3,457.0,96
 2026-11-05,Worms,Q,m3/s,438.0,454.8,463.0,96
@@ -3063,6 +3114,7 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Worms,Q,m3/s,846.0,854.9,865.0,96
 2026-12-30,Worms,Q,m3/s,860.0,865.9,870.0,96
 2026-12-31,Worms,Q,m3/s,832.0,849.9,870.0,96
+2027-01-01,Worms,Q,m3/s,822.0,840.7,875.0,96
 2026-11-03,Worms,W,cm,-3.0,-2.9,-2.0,22
 2026-11-04,Worms,W,cm,-4.0,-2.6,1.0,96
 2026-11-05,Worms,W,cm,-5.0,0.4,3.0,96
@@ -3122,3 +3174,4 @@ datum,meetpunt,grootheid,eenheid,laagste,gemiddelde,hoogste,metingen
 2026-12-29,Worms,W,cm,111.0,112.9,115.0,96
 2026-12-30,Worms,W,cm,114.0,115.2,116.0,96
 2026-12-31,Worms,W,cm,108.0,111.9,116.0,96
+2027-01-01,Worms,W,cm,106.0,109.9,117.0,96
